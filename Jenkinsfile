@@ -26,8 +26,8 @@ pipeline {
   }
   
   parameters {
-    choice(name: 'OLD_VERSION', choices: ['2.44.0', '2.43.0', '2.42.0', '2.41.0'], description: 'Old Version')
-    choice(name: 'NEW_VERSION', choices: ['2.45.0', '2.44.0', '2.43.0', '2.42.0'], description: 'New Version')
+    choice(name: 'OLD_VERSION', choices: ['2.45.0', '2.44.0', '2.43.0', '2.42.0', '2.41.0'], description: 'Old Version')
+    choice(name: 'NEW_VERSION', choices: ['2.46.0', '2.45.0', '2.44.0', '2.43.0', '2.42.0'], description: 'New Version')
   }
 
   stages {
